@@ -4,7 +4,7 @@ import streamlit as st
 
 
 @st.dialog("Share Class Link")
-def share_subject_dialog(subject_name, subject_code, base_url="snapclass"):
+def share_subject_dialog(subject_name, subject_code, base_url="ai-attendance-app-bpd8qmztwncicehzch2her"):
     app_domain = base_url.rstrip("/")
     join_url = f"{app_domain}/?join-code={subject_code}"
 
